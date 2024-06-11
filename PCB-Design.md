@@ -5,6 +5,7 @@ The PCB design for this project includes several key components and features to 
 ## Components and Layout
 
 ### Figure 1: Schematic PCB Design
+![](https://github.com/elestrategaactual/Didactic-Measuring-Node-for-Equilibrium-Evaluation/blob/main/Documents/PCB/Schematic.png)
 
 #### Buttons
 - **Quantity:** 3
@@ -56,17 +57,11 @@ The PCB design for this project includes several key components and features to 
 This design ensures a robust, functional, and expandable PCB suitable for the project's requirements while allowing for future enhancements.
 
 
-
-
-
-![](https://github.com/elestrategaactual/Didactic-Measuring-Node-for-Equilibrium-Evaluation/blob/main/Documents/PCB/PCB_3d_model.png)
-
-
-
-![](https://github.com/elestrategaactual/Didactic-Measuring-Node-for-Equilibrium-Evaluation/blob/main/Documents/PCB/PCB_3d_model2.png)
-
-![](https://github.com/elestrategaactual/Didactic-Measuring-Node-for-Equilibrium-Evaluation/blob/main/Documents/PCB/Schematic.png)
-
 ![](https://github.com/elestrategaactual/Didactic-Measuring-Node-for-Equilibrium-Evaluation/blob/main/Documents/PCB/PCB_up_layaut.png)
 
 ![](https://github.com/elestrategaactual/Didactic-Measuring-Node-for-Equilibrium-Evaluation/blob/main/Documents/PCB/PCB_bottom_layaut.png)
+
+![](https://github.com/elestrategaactual/Didactic-Measuring-Node-for-Equilibrium-Evaluation/blob/main/Documents/PCB/PCB_3d_model.png)
+
+![](https://github.com/elestrategaactual/Didactic-Measuring-Node-for-Equilibrium-Evaluation/blob/main/Documents/PCB/PCB_3d_model2.png)
+
