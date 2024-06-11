@@ -1,5 +1,5 @@
 # PCB Design Overview
-
+[EasyEda project](https://oshwlab.com/ihernandezt/amsca)
 The PCB design for this project includes several key components and features to ensure functionality and expandability. Below is a detailed overview of the components and layout:
 
 ## Components and Layout
