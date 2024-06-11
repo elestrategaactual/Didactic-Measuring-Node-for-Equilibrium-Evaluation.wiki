@@ -1,0 +1,1 @@
+In this section you will find information about the desing of the prototype from the harware selection to the code structure.
