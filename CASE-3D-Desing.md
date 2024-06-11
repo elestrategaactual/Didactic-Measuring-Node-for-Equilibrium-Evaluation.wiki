@@ -1,0 +1,1 @@
+In this section you will find all the information related to the Case desing and dimensions.
